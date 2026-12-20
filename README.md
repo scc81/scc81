@@ -25,6 +25,9 @@
 <br><br>
 <b>Round 3:</b> Batter Up<br>
 <img src="assets/bot-vs-bot-round3.gif" width="640" alt="Round 3: the bandaged rival lobs a plasma ball, the hero portals it away, the rival bats it back with a frying pan, the hero gets zapped. Score 1-1, sudden death next." />
+<br><br>
+<b>Round 4:</b> Sudden Death<br>
+<img src="assets/bot-vs-bot-round4.gif" width="640" alt="Round 4: a high-noon showdown over a trophy; the beams collide and explode, and a little robot vacuum rolls off with the trophy. Final score 1-1-1." />
 </div>
 
 ### 🧪 Things that live in my house
