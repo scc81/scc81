@@ -15,6 +15,11 @@
 
 ---
 
+### 🥊 Now showing: Bot vs Bot, Round 1
+<div align="center">
+<img src="assets/bot-vs-bot.gif" width="576" alt="Two rival pixel robots: one triggers a portal trap, the other falls through it onto him. Draw." />
+</div>
+
 ### 🧪 Things that live in my house
 ```text
  [rack]      one very loud server that sounds like a jet taking off
