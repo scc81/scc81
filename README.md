@@ -15,9 +15,13 @@
 
 ---
 
-### 🥊 Now showing: Bot vs Bot, Round 1
+### 🥊 Bot vs Bot
 <div align="center">
+<b>Round 1:</b> The Trap<br>
 <img src="assets/bot-vs-bot.gif" width="576" alt="Two rival pixel robots: one triggers a portal trap, the other falls through it onto him. Draw." />
+<br><br>
+<b>Round 2:</b> Return to Sender<br>
+<img src="assets/bot-vs-bot-round2.gif" width="640" alt="Round 2: lab-coat robots; the rival rolls a doomsday bomb around a corner, a portal sends it back, boom. Then the rival's ray gun charges up. To be continued." />
 </div>
 
 ### 🧪 Things that live in my house
