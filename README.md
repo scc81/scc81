@@ -27,7 +27,9 @@
 <img src="assets/bot-vs-bot-round3.gif" width="640" alt="Round 3: the bandaged rival lobs a plasma ball, the hero portals it away, the rival bats it back with a frying pan, the hero gets zapped. Score 1-1, sudden death next." />
 <br><br>
 <b>Round 4:</b> Sudden Death<br>
-<img src="assets/bot-vs-bot-round4.gif" width="640" alt="Round 4: a high-noon showdown over a trophy; the beams collide and explode, and a little robot vacuum rolls off with the trophy. Final score 1-1-1." />
+<img src="assets/bot-vs-bot-round4.gif" width="640" alt="Round 4: a high-noon showdown over a trophy; the beams collide and explode, and a little robot vacuum rolls off with the trophy. Final score 1-1-1." /><br><br>
+<b>Round 5:</b> The Team-Up<br>
+<img src="assets/bot-vs-bot-round5.gif" width="640" alt="Round 5: the rivals call a truce to get the trophy back from the robot vacuum. It taps their trap on purpose and portals their own ray-gun beam back at them. Then it bonks a wall, the trophy lands between them, and the truce is over. Score: Roombot 2." />
 </div>
 
 ### 🧪 Things that live in my house
