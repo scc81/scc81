@@ -22,6 +22,9 @@
 <br><br>
 <b>Round 2:</b> Return to Sender<br>
 <img src="assets/bot-vs-bot-round2.gif" width="640" alt="Round 2: lab-coat robots; the rival rolls a doomsday bomb around a corner, a portal sends it back, boom. Then the rival's ray gun charges up. To be continued." />
+<br><br>
+<b>Round 3:</b> Batter Up<br>
+<img src="assets/bot-vs-bot-round3.gif" width="640" alt="Round 3: the bandaged rival lobs a plasma ball, the hero portals it away, the rival bats it back with a frying pan, the hero gets zapped. Score 1-1, sudden death next." />
 </div>
 
 ### 🧪 Things that live in my house
